@@ -1,7 +1,7 @@
 ``Welcome to the Tests wiki!
 
 
-[[Link to page2|page1]]
+[[Link to page2|page2]]
 
 Test page 
 
