@@ -1,6 +1,8 @@
 ``Welcome to the Tests wiki!
 
 
+[[Link to page1|page1]]
+
 Test page 
 
 ```mermaid
